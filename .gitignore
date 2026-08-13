@@ -22,7 +22,7 @@ npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 
-# local env files — NEVER commit these
+# local env files â€” NEVER commit these
 .env
 .env.local
 .env.development.local
@@ -31,9 +31,17 @@ yarn-error.log*
 
 # vercel
 .vercel
+.vercel-cache/
+.vercel-data/
+.vercel-config/
+
+# local verification fixtures
+/test-fixtures/
+/.npm-cache/
 
 # typescript
 *.tsbuildinfo
 next-env.d.ts
 
 .vercel
+

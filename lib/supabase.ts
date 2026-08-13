@@ -13,11 +13,8 @@ export type FutureLetter = {
   content: string
   recipient_email: string
   recipient_label: string
-  unlock_date: string
-  unlock_time: string | null
-  is_unlocked: boolean
-  photo_url: string | null
-  voice_url: string | null
+  unlock_at: string
   letter_type: string
   created_at: string
 }
+
